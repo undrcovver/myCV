@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+}
+.container {
+    width: 800px;
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.top {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+.left-block {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #ccc;
+    padding-right: 20px;
+}
+.initials {
+    font-size: 70px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.info {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+}
+.right-block {
+    width: 70%;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+.section p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+}
+.section .item {
+    margin-bottom: 15px;
+}
+.company {
+    font-weight: bold;
+}
